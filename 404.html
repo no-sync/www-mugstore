@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>NOVILOGY - Premium Mugs</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <head>
+	<meta charset="UTF-8">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="NOVILOGY - Premium handcrafted ceramic mugs for coffee lovers">
+	<title>NOVILOGY | Premium Ceramic Mugs Store</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+	<a href="#main-content" class="skip-link">Skip to main content</a>
+
+	<!-- Header -->
+	<header class="header">
+		<nav class="navbar container">
+			<div class="logo">
+				<i class="fas fa-mug-hot"></i>
+				<span>NOVILOGY</span>
+			</div>
+
+			<ul id="nav-links" class="nav-links">
+				<li><a href="#home">Home</a></li>
+				<li><a href="#products">Products</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+
+			<div class="nav-icons">
+				<button class="cart-icon" id="cart-btn" aria-label="Open cart">
+					<i class="fas fa-shopping-cart"></i>
+					<span class="cart-count">0</span>
+				</button>
+				<button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+					<i class="fas fa-bars"></i>
+				</button>
+			</div>
+		</nav>
+	</header>
+
+	<main id="main-content">
+		<!-- Hero -->
+		<section id="home" class="hero">
+			<div class="container hero-content">
+				<h1>Elevate Your Morning Ritual</h1>
+				<p>Discover our curated collection of handcrafted ceramic mugs, designed to bring art and comfort to every sip.</p>
+				<div class="hero-btns">
+					<a href="#products" class="btn btn-primary">Shop Collection</a>
+					<a href="#about" class="btn btn-secondary">Our Story</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- Products -->
+		<section id="products" class="products container">
+			<div class="section-header">
+				<div class="section-title">
+					<h2>Featured Mugs</h2>
+					<p>Handpicked designs for every style</p>
+				</div>
+				<div class="filters">
+					<button class="filter-btn active" data-filter="all">All</button>
+					<button class="filter-btn" data-filter="minimalist">Minimalist</button>
+					<button class="filter-btn" data-filter="artistic">Artistic</button>
+					<button class="filter-btn" data-filter="modern">Modern</button>
+				</div>
+			</div>
+
+			<div class="product-grid" id="product-grid">
+				<!-- Injected by JS -->
+			</div>
+		</section>
+	</main>
+
+	<!-- Cart Sidebar -->
+	<aside class="cart-sidebar" id="cart-sidebar">
+		<div class="cart-header">
+			<h2>Your Cart</h2>
+			<button id="close-cart" class="close-btn"><i class="fas fa-times"></i></button>
+		</div>
+		<div class="cart-items" id="cart-items">
+			<!-- Injected by JS -->
+		</div>
+		<div class="cart-footer">
+			<div class="coupon-section">
+				<input type="text" id="coupon-input" placeholder="Coupon Code">
+				<button id="apply-coupon" class="btn-apply">Apply</button>
+			</div>
+			<div class="cart-summary">
+				<div><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+				<div><span>Shipping</span><span id="cart-shipping">$0.00</span></div>
+				<div id="discount-row" style="display:none;"><span>Discount</span><span id="cart-discount">-$0.00</span></div>
+				<div class="total"><span>Total</span><span id="cart-total">$0.00</span></div>
+			</div>
+			<button class="btn btn-primary btn-checkout">Checkout Now</button>
+		</div>
+	</aside>
+
+	<div id="toast" class="toast"></div>
+
+	<!-- Footer -->
+	<footer class="footer" role="contentinfo">
+		<div class="container footer-grid">
+			<div class="footer-info">
+				<div class="logo">
+					<i class="fas fa-mug-hot" aria-hidden="true"></i>
+					<span>NOVILOGY</span>
+				</div>
+				<p>We provide the finest handcrafted mugs designed to match your sophisticated taste. Each piece is a blend of art and functionality.</p>
+				<div class="social-icons" aria-label="Social media links">
+					<a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+					<a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+					<a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+					<a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="Tiktok"><i class="fab fa-tiktok"></i></a>
+				</div>
+			</div>
+			<div class="footer-links">
+				<h3>Quick Links</h3>
+				<ul>
+					<li><a href="#">Privacy Policy</a></li>
+					<li><a href="#">Terms & Conditions</a></li>
+					<li><a href="#">Shipping Info</a></li>
+					<li><a href="#">Returns</a></li>
+				</ul>
+			</div>
+			<div class="footer-contact">
+				<h3>Contact Us</h3>
+				<p><i class="fas fa-envelope" aria-hidden="true"></i> novilogy-store@gmail.com</p>
+				<p><i class="fas fa-phone" aria-hidden="true"></i> +1 (676) 969-7332</p>
+				<p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> 1856 Park Court, San Francisco, CA 94124</p>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p class="copyright">
+            &copy; <span id="copyright"></span> Novilogy Store. All Rights Reserved.
+            </p>
+		</div>
+	</footer>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
